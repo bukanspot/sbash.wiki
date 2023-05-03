@@ -1,4 +1,3 @@
-# Alias
 In Linux, an alias is a shortcut that references a command. An alias replaces a string that invokes a command in the Linux shell with another user-defined string. Aliases are mostly used to replace long commands, improving efficiency and avoiding potential spelling errors. There are two types of aliases to create in Linux: Temporary and Permanent. Temporary aliases can be added using the alias command while permanent aliases require editing system files. In this repository have some file to config alias:
 - [Short](#short)
 - [Git](#git)
