@@ -1,1 +1,3 @@
-Welcome to the sbash wiki!
+# Table of Contents
+- [Installation](Installation)
+- [Alias](Alias)
