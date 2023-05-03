@@ -5,20 +5,20 @@ In Linux, an alias is a shortcut that references a command. An alias replaces a 
 - [Laravel](#laravel)
 - [Secret](#secret)
 
-## Short
+# Short
 - ml `dir_name` = "mkdir `dir-name` && ls -l"
 - mvl `dir_name` = "mv `dir_name` && ls -l"
 
-## Git
+# Git
 - gitm `branch_master` `branch_dev` `remote` = "git switch `branch_master` && git merge `branch_dev` && git push `remote` `branch_master` && git switch `branch_dev`"
 - gits = "git status"
 - gitc = "git commit -m"
 - gitl = "git log --oneline"
 
-## C Language
+# C Language
 - cmpl = "gcc src/*.c -o bin/main && ./bin/main"
 
-## Laravel
+# Laravel
 - lm-con = "php artisan make:controller"
 - lm-mig = "php artisan make:migration"
 - lm-mod = "php artisan make:model"
@@ -26,5 +26,5 @@ In Linux, an alias is a shortcut that references a command. An alias replaces a 
 - serve = "php artisan serve"
 - tinker = "php artisan tinker"
 
-## Secret
+# Secret
 - custom with your self
