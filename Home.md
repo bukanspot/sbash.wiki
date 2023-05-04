@@ -30,8 +30,9 @@ In Linux, an alias is a shortcut that references a command. An alias replaces a 
 - [Secret](#secret)
 
 ## Short
-- ml `dir_name` = "mkdir `dir-name` && ls -l"
-- mvl `dir_name` = "mv `dir_name` && ls -l"
+- md `dir_name` = "mkdir `dir_name` && cd `dir_name`"
+- mvl `dir_name` `dir_destination` = "mv `dir_name` `dir_destination` && ls -l"
+- cls = "clear && ls -l"
 
 ## Git
 - gitm `branch_master` `branch_dev` `remote` = "git switch `branch_master` && git merge `branch_dev` && git push `remote` `branch_master` && git switch `branch_dev`"
