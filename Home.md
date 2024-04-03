@@ -1,55 +1,40 @@
 # Installation
-*Just replace `.bashrc`* in your linux. You can copy and paste all off this code:
-
+For first, clone this repository or just download from release page.
 ```
-cd ~ && git clone https://github.com/bukanspot/sbash.git
+git clone https://github.com/bukanspot/sbash.git
 ```
+Go to cloned directory.
 ```
-touch sbash/basha/.basha_secret && cp sbash/build/.bashrc ~ && exec bash -l
+cd sbash
 ```
-To change emoticon, you can edit file in `emoticon`. For example:
-
+Give access to execute `install.sh` file.
 ```
-nano ~/sbash/emoticon
-```
-
-To edit alias edit file in `basha`. For example:
-```
-cd ~/sbash/basha/ && ls -l
-```
-```
-nano .basha_short
+chmod +x install.sh
 ```
 
-# Alias
-In Linux, an alias is a shortcut that references a command. An alias replaces a string that invokes a command in the Linux shell with another user-defined string. Aliases are mostly used to replace long commands, improving efficiency and avoiding potential spelling errors. There are two types of aliases to create in Linux: Temporary and Permanent. Temporary aliases can be added using the alias command while permanent aliases require editing system files. In this repository have some file to config alias:
-- [Short](#short)
-- [Git](#git)
-- [C Language](#c-language)
-- [Laravel](#laravel)
-- [Secret](#secret)
+## Install
+To install this script use `install.sh` file.
+```
+./install.sh
+```
 
-## Short
-- md `dir_name` = "mkdir `dir_name` && cd `dir_name`"
-- mvl `dir_name` `dir_destination` = "mv `dir_name` `dir_destination` && ls -l"
-- cls = "clear && ls -l"
+## Update
+To update the installation use `install.sh` file from source directory or downloaded directory.
+```
+./install.sh
+```
+_This work if the `~/.sbash/` directory is detected_
 
-## Git
-- gitm `branch_master` `branch_dev` `remote` = "git switch `branch_master` && git merge `branch_dev` && git push `remote` `branch_master` && git switch `branch_dev`"
-- gits = "git status"
-- gitc = "git commit -m"
-- gitl = "git log --oneline"
+## Reinstall
+To reinstall this script use `[clean]` option.
+```
+./install clean
+```
+_Do this from source file cloned directory or downloaded file directory (not in installation directory)_
 
-## C Language
-- cmpl = "gcc src/*.c -o bin/main && ./bin/main"
-
-## Laravel
-- lm-con = "php artisan make:controller"
-- lm-mig = "php artisan make:migration"
-- lm-mod = "php artisan make:model"
-- migrate = "php artisan migrate"
-- serve = "php artisan serve"
-- tinker = "php artisan tinker"
-
-## Secret
-- custom with your self
+## Uninstall
+To uninstall this script use `[remove]` option.
+```
+./install.sh remove
+```
+_Or just use `./install.sh` from installation directory, it will give question to uninstall._
