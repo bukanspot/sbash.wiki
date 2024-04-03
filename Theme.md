@@ -1,4 +1,3 @@
-# Theme
 This script can give option to change theme (.bashrc) file option to use.
 
 ## Directory
